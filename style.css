@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+@property --rotate {
+    syntax:"<angle>";
+    inherits: false;
+    initial-value: 0deg;
+}
+
+
+
+.card{
+    height: 60vh;
+    width: 25vw;
+    /* background-color: rgb(0, 0, 0); */
+   
+    border-radius: 10px;
+    /* position: relative; */
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1vw;
+    gap: 20px;
+    transition: ease 0.5s;
+    animation-play-state: paused;
+    box-shadow: 0 0 0px #F365F5;
+    text-shadow: 0 0 0px #F365F5;
+}
+
+.card:hover{
+    scale: 1.05;
+    border-width: 5px;
+    background: 
+        linear-gradient(#000000) padding-box ,
+        conic-gradient(from var(--rotate), #F365F5, #000000, #F365F5, #000000) border-box;
+    border :  5px solid rgb(0, 0, 0, 0);
+    /* padding: 2px solid #d34848 */
+    box-shadow: 0 0 40px #F365F5;
+    animation: rotate 6s linear  infinite;
+    color: #F365F5 ;
+    animation-play-state: running;
+    text-shadow: 0 0 10px #F365F5;
+
+}
+@keyframes rotate{
+    from{
+        --rotate: 0deg;
+    }
+    to{
+        --rotate: 360deg;
+        
+    }
+
+}
+
+.card img{
+    height: 38vh;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    /* margin-left:6vh ; */
+}
+
+.card h1{
+    font-size: 2vw;
+}
+
+.card:hover h1 {
+    text-shadow:0 0 15px #F365F5;
+    
+}
+
+
+.card:hover p {
+    text-shadow:0 0 15px #F365F5;
+    
+}
